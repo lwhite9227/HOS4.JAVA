@@ -2,6 +2,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "VehicleApp",
+            "request": "launch",
+            "mainClass": "com.mycompany.app.main.VehicleApp",
+            "projectName": "my-app"
+        },
+        {
+            "type": "java",
             "name": "Launch App",
             "request": "launch",
             "cwd": "${workspaceFolder}",
